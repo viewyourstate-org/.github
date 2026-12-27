@@ -6,13 +6,13 @@ Taking part in lawmaking is only worth the effort if you can see what became of 
 
 We want anyone in Europe to be able to follow a law from the EU draft through the national level to the regions, see where they can have a say, and see afterwards what became of it.
 
-Austria is the first country and the test of the idea. The [Begutachtungs-Monitor](https://begutachtungs-monitor.at) ([code](https://github.com/viewyourstate-org/begutachtungs-monitor)) follows a draft from the public consultation through the government bill and Parliament to the promulgated law, at the federal level and in all nine states. Germany is next.
+Austria is the first country and the test of the idea. The [Gesetzgebungsmonitor](https://gesetzgebungsmonitor.at) ([code](https://github.com/viewyourstate-org/gesetzgebungsmonitor)) follows a draft from the public consultation through the government bill and Parliament to the promulgated law, at the federal level and in all nine states. Germany is next.
 
 ## Work with us
 
-- **Something is wrong or missing?** Open an [issue](https://github.com/viewyourstate-org/begutachtungs-monitor/issues) or write to us.
+- **Something is wrong or missing?** Open an [issue](https://github.com/viewyourstate-org/gesetzgebungsmonitor/issues) or write to us.
 - **You need something the monitor does not do yet?** Ask for a feature.
 - **You know someone we should talk to?** Put us in touch.
 - **You want to show it to your organisation?** Request a workshop.
 
-One address for all of it: <kontakt@begutachtungs-monitor.at>
+One address for all of it: <kontakt@gesetzgebungsmonitor.at>
